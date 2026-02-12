@@ -1,0 +1,3 @@
+[submodule "src/bt"]
+	path = src/bt
+	url = https://github.com/BehaviorTree/BehaviorTree.CPP.git
