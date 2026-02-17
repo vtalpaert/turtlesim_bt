@@ -50,13 +50,12 @@ Executed when the battery is **below 50%**:
 
 ## Setup
 
-1. **Install ROS2**: This package was developed using ROS2. Make sure that you have ROS2 installed on your machine.
+1. **Install ROS2**: This package was tested on ROS2 Humble and Jazzy. Make sure that you have ROS2 (desktop version) installed on your machine.
 
-2. **Install Dependencies**:
-   - `geometry_msgs`: Provides message types for motion commands.
-   - `turtlesim`: Simulates a turtle in a 2D space.
-   - [`behaviortree_cpp`](https://github.com/BehaviorTree/BehaviorTree.CPP): Used for creating the behavior tree. Should be cloned if you used `--recursive`
-   - Optional, use [`Groot`](https://github.com/BehaviorTree/Groot) for visual editor and debugger for Behavior Trees
+2. **Dependencies**:
+   - Install git and ZeroMQ: `sudo apt install git libzmq3-dev`
+   - [`behaviortree_cpp`](https://github.com/BehaviorTree/BehaviorTree.CPP) will be installed by the recursive clone below
+   - Optional, use [`Groot`](https://github.com/BehaviorTree/Groot) for visual editor and debugger for Behavior Trees if you have time left
 
 3. **Clone the Repository**:
    Clone this repository to your workspace and build the package. **Important**: Use the `--recursive` flag to clone submodules.
@@ -73,6 +72,7 @@ Executed when the battery is **below 50%**:
 
    ```bash
    source install/setup.bash
+   ros2 launch turtlesim_bt launch_turtlesim_bt.launch.py
    ```
 
 ## Exercise Instructions
@@ -109,7 +109,7 @@ You should see the turtle moving, changing pen and background colors, and reacti
 - The **Inverter** node can be useful for checking the opposite of a condition
 - Consider using **SubTree** nodes to organize complex behavior into reusable components
 
-### Using Groot
+### Using Groot (if time left)
 
 **Groot** is a graphical interface developed by the BehaviorTree.CPP authors to:
 
